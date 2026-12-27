@@ -1,0 +1,62 @@
+id,difficulty,question,model_answer,source_pages,response_time_sec,memory_mb,manual_score_0_or_1,hallucinated_yes_no
+1,easy,What is the total number of credits proposed for the four-year B.Tech/B.E. in CSE program?,The total number of credits proposed for the four-year B.Tech/B.E. in CSE program is 163.,"[15, 197]",11.23,632.88,1,No
+2,easy,What is the credit value for 1 hour of Lecture (L) per week and 2 hours of Practical (P) per week?,"According to the provided document, the credit value for:
+
+* 1 hour of Lecture (L) per week is 1 Credit
+* 2 hours of Practical (P) per week is 1 Credit","[18, 15]",12.62,632.7,1,No
+3,easy,Who was the Chairman of the Committee for Model Curriculum for CSE?,"Dr. Pankaj Jalote, Distinguished Professor and founding Director, IIIT-Delhi.","[5, 5]",4.13,632.89,1,No
+4,easy,What is the duration of the mandatory Student Induction Program (SIP) at the start of the first year?,The mandatory Student Induction Program (SIP) at the start of the first year has a duration of three weeks.,"[185, 19]",4.73,633.11,1,No
+5,easy,What is the evaluation weightage split between Internal Assessment and End Semester Exam for Theory courses?,"According to [Page 19], for Theory courses, the evaluation weightage split is:
+
+Internal Assessment: 60%
+End Semester Exam: 40%","[19, 193]",5.23,633.37,0,Yes
+6,easy,What are the minimum marks required to pass individually in internal assessment and end semester exams?,"According to the context, the minimum marks required to pass individually in internal assessment and end semester exams are 40%.","[19, 193]",3.98,633.43,1,No
+7,easy,What is the course code and credit value for Data Structure and Algorithms?,"According to the context, the course code for Data Structure and Algorithms is CS-301, and the credit value is 5.","[85, 16]",4.11,633.6,1,No
+8,easy,In which semester is the core course Machine Learning (PCC CS-603) offered?,I cannot find this information in the provided document.,"[24, 11]",2.83,633.64,0,No
+9,easy,What is the credit breakup for Professional Core Courses (PCC) in the UG CSE structure?,"According to the context, the credit breakup for Professional Core Courses (PCC) in the UG CSE structure is 59 credits.","[15, 15]",5.26,633.84,1,No
+10,easy,What is the range of marks required for an AA/A+ grade?,"According to the provided context, the range of marks required for an AA/A+ grade is 91-100.","[20, 19]",4.54,634.05,1,No
+11,hard,List all five Micro Specializations suggested in Appendix-1 of the curriculum.,I cannot find this information in the provided document.,"[169, 169]",2.31,634.05,0,No
+12,hard,What are the two early exit options recommended in Appendix-4 for a B.Tech CSE student under NEP 2020 and their credit requirements?,"According to Appendix 4 of the AICTE Model Curriculum for UG Degree Course in Computer Science and Engineering, the two early exit options recommended for a B.Tech CSE student under NEP 2020 are:
+
+1. Certificate in Computer Science
+2. (No specific early exit option mentioned in the provided context)
+
+However, the Certificate in Computer Science is mentioned with a credit requirement of:
+
+1. 50% of the credits for B Tech
+2. 50% of CSE program core courses (some specific courses may be specified, so the leaving student has decent skills)","[197, 26]",17.25,634.14,0,No
+13,hard,"Compare the total credits allocated in Semester I, Semester II, and Semester VIII.","According to the context, the total credits allocated in each semester are:
+
+- Semester I: 3 (PEC Elective - I) + 3 (OEC Open Elective - I) = 6
+- Semester II: 3 (PEC Elective-II) + 3 (OEC Open-Elective-II) = 6
+- Semester VIII: 3 (PEC Elective-IV) + 3 (OEC Open-Elective-III) = 6","[18, 16]",18.86,634.21,0,Yes
+14,hard,What is the proposed limit on credits earned via Mode 4 (fully online including external evaluation) and Mode 3+4 combined?,"The proposed limit on credits earned via Mode 4 (fully online including external evaluation) is 8 credits. For Mode 3 and Mode 4 combined, the limit is 40% of the total credits.","[194, 192]",6.18,634.22,1,No
+15,hard,Which Graduate Attributes (GAs) does Operating Systems (PCC CS-403) contribute to significantly vs. somewhat?,"Based on the provided context, I can see that the course contributes significantly to:
+
+- CS3
+- (also to some graduate attributes for ECE)
+
+And somewhat to:
+
+- CS4
+- CS6","[148, 105]",5.63,634.6,0,Yes
+16,hard,List the prerequisites mentioned for Operating Systems (PCC CS-403).,"The prerequisites mentioned for Operating Systems (PCC CS-403) are:
+
+1. Familiarity with the C/C++ programming language
+2. PCC 402: Computer Organization and Computer Architecture","[129, 25]",6.11,634.71,0,No
+17,hard,What are the four modes of using online content in courses described in Appendix 3?,I cannot find this information in the provided document.,"[193, 191]",2.68,634.71,0,No
+18,hard,"In the Machine Learning (PCC CS-603) syllabus, which three textbooks are suggested alongside Jeeva Jose?","According to the context, the three suggested textbooks alongside Jeeva Jose's ""Introduction to Machine Learning"" are:
+
+1. Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong, ""Mathematics for Machine Learning"", Cambridge University Press (23 April 2020)
+2. Tom M. Mitchell, ""Machine Learning - McGraw Hill Education, International Edition""
+3. Aurélien Géron, ""Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"", O'Reilly Media, Inc. 2nd Edition","[127, 41]",16.41,634.79,1,No
+19,hard,What are the exact hours allocated to Universal Human Values I (SIP Module 1) and Physical Health (SIP Module 2) in the 3-week SIP?,I cannot find this information in the provided document.,"[185, 185]",2.76,631.39,0,No
+20,hard,"For Compiler Design (PEC CS-602), what are the two simplified languages mentioned for lab assignments A0-A5?","The two simplified languages mentioned for lab assignments A0-A5 are:
+
+1. MMC (a simple variant of C)
+2. TACoC (no further details are provided in the context)","[165, 164]",5.67,628.86,1,No
+21,unanswerable,What is the annual tuition fee per semester for a B.Tech CSE student under this curriculum?,I cannot find this information in the provided document.,"[15, 11]",7.94,582.7,1,No
+22,unanswerable,What is the minimum JEE Main percentile required for admission to B.Tech CSE?,I cannot find this information in the provided document.,"[197, 197]",7.04,539.98,1,No
+23,unanswerable,Who is the current Dean of Academics at IIT Bombay?,I cannot find this information in the provided document.,"[211, 211]",2.67,520.89,1,No
+24,unanswerable,What was the average placement package for B.Tech CSE graduates in 2025?,I cannot find this information in the provided document.,"[197, 21]",5.86,471.27,1,No
+25,unanswerable,How many hostel rooms are mandatory for every AICTE-approved engineering college?,I cannot find this information in the provided document.,"[15, 16]",6.68,428.86,1,No

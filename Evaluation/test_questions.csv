@@ -1,1 +1,26 @@
-
+id,difficulty,question,expected_answer,source_page
+1,easy,What is the total number of credits proposed for the four-year B.Tech/B.E. in CSE program?,163 credits,12
+2,easy,What is the credit value for 1 hour of Lecture (L) per week and 2 hours of Practical (P) per week?,"1 Credit each (1 Hr L = 1 Credit, 2 Hrs P = 1 Credit)",12
+3,easy,Who was the Chairman of the Committee for Model Curriculum for CSE?,"Dr. Pankaj Jalote (Distinguished Professor and founding Director, IIIT-Delhi)",2
+4,easy,What is the duration of the mandatory Student Induction Program (SIP) at the start of the first year?,Three weeks (3-week duration),16
+5,easy,What is the evaluation weightage split between Internal Assessment and End Semester Exam for Theory courses?,40% Internal Assessment and 60% End Semester Exam,16
+6,easy,What are the minimum marks required to pass individually in internal assessment and end semester exams?,40% marks individually in both internal assessment and end semester exams,16
+7,easy,What is the course code and credit value for Data Structure and Algorithms?,"PCC CS-301, 5 Credits (3L:0T:4P)",26
+8,easy,In which semester is the core course Machine Learning (PCC CS-603) offered?,Semester V (4 Credits: 3L:1T:0P),27
+9,easy,What is the credit breakup for Professional Core Courses (PCC) in the UG CSE structure?,59 credits,12
+10,easy,What is the range of marks required for an AA/A+ grade?,91-100,17
+11,hard,List all five Micro Specializations suggested in Appendix-1 of the curriculum.,1. Software Engineering 2. Machine Learning 3. Distributed and Cloud Systems 4. Human-Computer Interaction (HCI) 5. Advanced Mobile Communications / 5G,8
+12,hard,What are the two early exit options recommended in Appendix-4 for a B.Tech CSE student under NEP 2020 and their credit requirements?,"1. Certificate in Computer Science (50% of B.Tech credits & 50% of CSE core courses); 2. BSc in Computer Science (75% of B.Tech credits, at least 3 years, & 100% of CSE core courses)",194
+13,hard,"Compare the total credits allocated in Semester I, Semester II, and Semester VIII.",Semester I: 18 credits; Semester II: 23 credits; Semester VIII: 15 credits,26
+14,hard,What is the proposed limit on credits earned via Mode 4 (fully online including external evaluation) and Mode 3+4 combined?,Mode 4: 8 credits only; Mode 3 and Mode 4 combined: 40% of total credits (as per UGC),191
+15,hard,Which Graduate Attributes (GAs) does Operating Systems (PCC CS-403) contribute to significantly vs. somewhat?,"Significantly: CS3; Somewhat: CS6, CS8",132
+16,hard,List the prerequisites mentioned for Operating Systems (PCC CS-403).,1. Familiarity with C/C++ programming 2. PCC 402 (Computer Organization and Computer Architecture) 3. Must be scheduled in a semester after CS402,126
+17,hard,What are the four modes of using online content in courses described in Appendix 3?,1. Reference Mode 2. Flipped Mode 3. Screen Mode 4. Fully online,189
+18,hard,"In the Machine Learning (PCC CS-603) syllabus, which three textbooks are suggested alongside Jeeva Jose?","Marc Peter Deisenroth et al. (Mathematics for Machine Learning), Tom M. Mitchell (Machine Learning), and Aurélien Géron (Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow)",124
+19,hard,What are the exact hours allocated to Universal Human Values I (SIP Module 1) and Physical Health (SIP Module 2) in the 3-week SIP?,SIP Module 1 (UHV I): 22 hours; SIP Module 2 (Physical Health): 51 hours,181
+20,hard,"For Compiler Design (PEC CS-602), what are the two simplified languages mentioned for lab assignments A0-A5?",MMC and TACoC,161
+21,unanswerable,What is the annual tuition fee per semester for a B.Tech CSE student under this curriculum?,I cannot find this information in the provided document.,N/A
+22,unanswerable,What is the minimum JEE Main percentile required for admission to B.Tech CSE?,I cannot find this information in the provided document.,N/A
+23,unanswerable,Who is the current Dean of Academics at IIT Bombay?,I cannot find this information in the provided document.,N/A
+24,unanswerable,What was the average placement package for B.Tech CSE graduates in 2025?,I cannot find this information in the provided document.,N/A
+25,unanswerable,How many hostel rooms are mandatory for every AICTE-approved engineering college?,I cannot find this information in the provided document.,N/A
