@@ -1,0 +1,26 @@
+rank,university_name,city_state,ai_curriculum_score,research_labs_score,industry_tieups_score,digital_infra_score,campus_scale_score,total_score_25
+1,BITS Pilani,Pilani Rajasthan,5,5,5,5,5,25
+2,VIT Vellore,Vellore Tamil Nadu,5,4,5,5,5,24
+3,Manipal Academy of Higher Education (MAHE),Manipal Karnataka,5,4,5,5,5,24
+4,Thapar Institute of Engineering & Technology,Patiala Punjab,5,4,5,4,5,23
+5,SRM Institute of Science and Technology,Kattankulathur Tamil Nadu,4,4,5,5,5,23
+6,Amity University,Noida UP,4,4,4,5,5,22
+7,Shiv Nadar University,Greater Noida UP,5,5,4,4,4,22
+8,Ashoka University,Sonipat Haryana,4,5,4,5,4,22
+9,Symbiosis International University,Pune Maharashtra,4,3,4,5,5,21
+10,LPU (Lovely Professional University),Phagwara Punjab,4,3,4,5,5,21
+11,Chandigarh University,Mohali Punjab,4,3,4,5,5,21
+12,PES University,Bengaluru Karnataka,5,4,4,4,4,21
+13,RV University,Bengaluru Karnataka,5,4,4,4,4,21
+14,BML Munjal University,Gurugram Haryana,4,4,4,4,4,20
+15,Bennett University,Greater Noida UP,5,3,4,4,4,20
+16,Kalinga Institute of Industrial Technology (KIIT),Bhubaneswar Odisha,4,3,4,4,5,20
+17,Sastra Deemed University,Thanjavur Tamil Nadu,4,4,4,4,4,20
+18,NMIMS University,Mumbai Maharashtra,4,3,4,5,4,20
+19,Christ University,Bengaluru Karnataka,4,3,4,4,5,20
+20,Jain University,Bengaluru Karnataka,4,3,4,4,4,19
+21,UPES Dehradun,Dehradun Uttarakhand,4,3,4,4,4,19
+22,Woxsen University,Hyderabad Telangana,4,3,4,4,4,19
+23,Krea University,Sri City Andhra Pradesh,4,4,3,4,3,18
+24,Shoolini University,Solan Himachal Pradesh,4,4,3,3,4,18
+25,O.P. Jindal Global University,Sonipat Haryana,3,4,3,4,4,18
